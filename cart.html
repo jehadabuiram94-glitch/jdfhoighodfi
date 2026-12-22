@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السلة | جوف</title>
+    <script src="./common.js" defer></script>
+    <script src="./cart.js" defer></script>
+    <script src="./main.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style3.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- mayar header  -->
+    <header>
+        <a class="logo" href="./index.html">
+            <i class="fa-brands fa-pagelines" style="color: rgb(6, 60, 49);"></i>
+            جوف
+        </a>
+        <ul class="navbar">
+            <li> <a href="./index.html" > الرئيسية </a> </li>
+            <li> <a href="./products.html" class="products-active"> المنتجات</a> </li>
+        </ul>
+        <div class="profile">
+            <i class="fa-solid fa-user" style="color: rgb(6, 60, 49);"></i>
+            <a href="./cart.html">
+                <i class="fa-solid fa-cart-shopping " style="color: rgb(6, 60, 49);"></i>
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+    </header>
+
+    <div class="cart">
+
+        <h1>سلة المشتريات </h1>
+
+        <ul class="cart-list"></ul>
+
+        <p class="total-title">
+            Total Price:
+        </p>
+
+        <p class="total">
+            $0
+        </p>
+
+    </div>
+    
+    <footer>
+        <div class="right">
+            <div class="web">
+                <i class="fa-brands fa-pagelines" style="color: white;"> </i>
+                <h3>جوف</h3>
+            </div>
+            <p>منتجات طبيعية... من جوف بلادنا </p>
+        </div>
+        <div class="center1">
+            <a href="./index.html" target="_blank"> الرئيسية</a>
+            <span>|</span>
+            <a href="./products.html" target="_blank"> المنتجات</a>
+        </div>
+        <div class="center2">
+            <p>اشترك في نشرتنا البريدية </p>
+            <div class="enter">
+                <input type="email" placeholder="ادخل بريدك الالكتروني">
+                <button id="send">
+                    <i class="fa-solid fa-paper-plane" style="color: rgb(248, 253, 251);"></i>
+                </button>
+            </div>
+        </div>
+        <div class="left">
+            <div clss="photo">
+                <a href="" target="_blank">
+                    <i class="fa-brands fa-x-twitter" style="color: rgb(248, 253, 251);"></i>
+                </a>
+                <a href="" target="_blank">
+                    <i class="fa-brands fa-square-facebook" style="color: rgb(248, 253, 251);"></i>
+                </a>
+                <a href="" target="_blank">
+                    <i class="fa-brands fa-instagram" style="color: rgb(248, 253, 251);"></i>
+                </a>
+            </div>
+            <p> جوف.جميع الحقوق محفوطة 2026</p>
+        </div>
+
+
+    </footer>
+    </body>
+
+</html>
